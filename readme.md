@@ -1,4 +1,5 @@
 # Local Information Retrieval System
+The dataset can be access from here https://www.kaggle.com/datasets/asad1m9a9h6mood/news-articles
 
 
 ## Installation
